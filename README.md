@@ -1,7 +1,5 @@
 <div align="center">
 
-<!-- Animated Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=200&section=header&text=Sushanth%20Soma&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Building%20Practical%20Tools%20%26%20Helpful%20Software%20That%20Eliminates%20Friction&descAlignY=58&descSize=16" width="100%"/>
 
 <p>
   <a href="https://www.linkedin.com/in/sushantsoma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -15,7 +13,7 @@
 
 ## 👋 Hey, I'm Sushanth
 
-I love **building helpful, zero-nonsense tools** that solve annoying real-world problems—whether that's an Android Accessibility overlay to rescue thousands of Memories in minutes, browser/desktop utilities, or full-stack web apps.
+I love **building helpful, zero-nonsense tools** that solve annoying real-world problems
 
 - ⚡ **Builder Mindset**: Find tedious friction → automate it cleanly → ship it open source
 - 🛠️ **Focus Areas**: Android Automation, TypeScript / React Web Apps, Developer Tooling & Scripting
