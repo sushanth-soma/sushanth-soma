@@ -1,100 +1,92 @@
-<h1 align="center">Hi, I'm Sushanth Soma 👋</h1>
-<h3 align="center">Software Engineer @ Dassault Systèmes · Frontend & Full-Stack · JavaScript / TypeScript / React</h3>
+<div align="center">
 
-<p align="center">
+<!-- Animated Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0F172A&height=200&section=header&text=Sushanth%20Soma&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Building%20Practical%20Tools%20%26%20Helpful%20Software%20That%20Eliminates%20Friction&descAlignY=58&descSize=16" width="100%"/>
+
+<p>
   <a href="https://www.linkedin.com/in/sushantsoma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:sushanthsoma@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/sushant-soma"><img src="https://img.shields.io/badge/Older%20GitHub-sushant--soma-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="mailto:sushanthsoma@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/sushant-soma"><img src="https://img.shields.io/badge/Archive%20GitHub-sushant--soma-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
----
-
-## 🚀 About Me
-
-I build complex, interaction-heavy web products at **Dassault Systèmes**, working end-to-end across the frontend and application layers, from rendering engines and vector graphics to analytics dashboards and media tooling.
-
-- 💼 **Software Engineer at Dassault Systèmes** (Feb 2024 – present), shipping features for enterprise 3D/media products used in engineering workflows
-- 🧩 Strong in **ReactJS, TypeScript, SVG/vector rendering, Node.js and REST APIs**
-- 🐞 Comfortable owning problems end-to-end: building features, debugging production issues and finding root causes
-- 🎓 B.E. Computer Science, BMS College of Engineering (2020–2024)
-- 🔭 **Open to** Software Engineer II / Senior Frontend / Full-Stack roles at product companies · Bengaluru / Remote
-- 📫 **sushanthsoma@gmail.com**
-
-> 📂 Looking for my earlier work? See my older profile: **[github.com/sushant-soma](https://github.com/sushant-soma)**
+</div>
 
 ---
 
-## 💼 What I Work On
+## 👋 Hey, I'm Sushanth
 
-### 🎬 xMedia — multi-format media player
-- Built an **analytics dashboard** (Netvibes) tracking user preferences such as material selections, with pie charts and structured data tables
-- Built an **image & video comparison** feature: slider-based split view and transparency modes, with synchronized playback and controls
-- Improved usability: player window resizing, asset viewer tile handling, service-level error handling
+I love **building helpful, zero-nonsense tools** that solve annoying real-world problems—whether that's an Android Accessibility overlay to rescue thousands of Memories in minutes, browser/desktop utilities, or full-stack web apps.
 
-### ✏️ xHighlight — rendering & vector graphics (React)
-- Redesigned **sectioning and hatching** with per-part hatch logic, improving rendering accuracy across components
-- Worked on **advanced SVG generation**: digger-based extraction and scene-in-scene composition for vector images
-- Delivered **magnet line** functionality for alignment precision and better interaction
-- Investigated and resolved multiple IRs (incident reports), tracing root causes and improving system stability
-
-<!-- TIP: add 1–2 real numbers per bullet if you can (e.g. "reduced render time by X%", "used by N users/teams"). Only add figures that are true and that you can discuss in an interview. -->
+- ⚡ **Builder Mindset**: Find tedious friction → automate it cleanly → ship it open source
+- 🛠️ **Focus Areas**: Android Automation, TypeScript / React Web Apps, Developer Tooling & Scripting
+- 🎓 **Background**: B.E. in Computer Science & Engineering, BMS College of Engineering (2020–2024)
+- 📫 **Reach Me**: `sushanthsoma@gmail.com`
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Builds
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Frontend & Backend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![SVG](https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black)
-
-**Data, Tools & DevOps**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Concepts:** REST APIs · Event-driven architecture · Design patterns · Scalable systems · Generative AI workflows
-
----
-
-## ⭐ Projects
-
-### 🚗 Lets Go — organization ride-sharing app
-A mobile app that lets people within an organization discover and coordinate shared travel.
-- **Room-based matching system** groups users with similar routes
-- Optimized ride allocation to improve convenience and cut commute costs
-- 🔗 Repo: `[add link]` · Stack: `[add stack]`
-
-### 🏆 Hardware Hackathon — 2nd Place
-An **IoT food-quality monitoring system** with real-time sensor tracking and threshold-based alerts.
-- 🔗 Repo: `[add link]` · Stack: `[add sensors / MCU / backend]`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 <a href="https://github.com/sushanth-soma/SnapRemover">SnapRemover</a></h3>
+      <p><b>Android Accessibility Overlay (Kotlin)</b></p>
+      <p>Built when Snapchat enforced strict Memories storage limits—automates 100-snap batch deletions and one-by-one Following/Friends cleanup right over the app without root or credentials.</p>
+      <sub><code>Kotlin</code> · <code>AccessibilityService</code> · <code>Coroutines</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 <a href="https://github.com/sushanth-soma/LinkTrail">LinkTrail</a></h3>
+      <p><b>Web Application (TypeScript)</b></p>
+      <p>Clean, fast link organization and navigation experience built with modern TypeScript and component-driven UI architecture.</p>
+      <sub><code>TypeScript</code> · <code>Frontend</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🖥️ <a href="https://github.com/sushanth-soma/engineer-os">engineer-os</a></h3>
+      <p><b>Developer Workspace & Productivity System (TypeScript)</b></p>
+      <p>An opinionated operating environment designed to streamline daily engineering workflows, notes, and focus.</p>
+      <sub><code>TypeScript</code> · <code>Workflow</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ <a href="https://github.com/sushanth-soma/CursorCustomizer">CursorCustomizer</a> & <a href="https://github.com/sushanth-soma/fcc-autostart">fcc-autostart</a></h3>
+      <p><b>Desktop & Automation Utilities (JS / PowerShell)</b></p>
+      <p>Lightweight utilities crafted to customize daily tools and automate repetitive startup & coding workflows on Windows.</p>
+      <sub><code>JavaScript</code> · <code>PowerShell</code> · <code>Automation</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🎓 Education & Learning
+## 🧰 Toolbox
 
-- **B.E. Computer Science Engineering**, BMS College of Engineering (2020–2024)
-- Google Cybersecurity Professional Certificate · Python Bootcamp · Data Science coursework
+<div align="center">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Snapshot
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sushanth-soma&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushanth-soma&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sushanth-soma&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushanth-soma&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
 
-## 📬 Let's Connect
-
-Open to **Software Engineer II / Senior Frontend / Full-Stack** opportunities at product companies and well-funded startups.
-Reach me at **sushanthsoma@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/sushantsoma).
+<div align="center">
+  <sub>Always tinkering, automating, and shipping helpful software. Feel free to explore or say hi at <a href="mailto:sushanthsoma@gmail.com">sushanthsoma@gmail.com</a>.</sub>
+</div>
